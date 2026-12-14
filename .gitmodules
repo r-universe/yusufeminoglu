@@ -1,5 +1,13 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "aeflab"]
+	path = aeflab
+	url = https://gitlab.com/geophilo1/aeflab
+[submodule "spatialmllab"]
+	path = spatialmllab
+	url = https://gitlab.com/geophilo1/spatialmllab
+[submodule "urbanmorph"]
+	path = urbanmorph
+	url = https://gitlab.com/geophilo1/urbanmorph
