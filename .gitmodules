@@ -5,6 +5,9 @@
 [submodule "aeflab"]
 	path = aeflab
 	url = https://gitlab.com/geophilo1/aeflab
+[submodule "centralplaces"]
+	path = centralplaces
+	url = https://gitlab.com/geophilo1/centralplaces
 [submodule "multihazard"]
 	path = multihazard
 	url = https://gitlab.com/geophilo1/multihazard
